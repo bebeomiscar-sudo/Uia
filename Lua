@@ -1,7 +1,7 @@
 -- Modified LinoriaLib Example
 -- Compatible with: Rounded UI, visual polish, full mobile/touch support
 
-local Library = loadstring(game:HttpGet('YOUR_RAW_LINK_HERE'))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/bebeomiscar-sudo/Ui/refs/heads/main/Ui"))()
 
 local Window = Library:CreateWindow({
     Title = 'Example menu',
